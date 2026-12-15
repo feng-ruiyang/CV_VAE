@@ -1,0 +1,7 @@
+{
+    "run_name": "vae_01",
+    "lr": 0.001,
+    "batch_size": 64,
+    "seed": 4186,
+    "epochs": 50
+}
